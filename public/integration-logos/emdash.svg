@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="EmDash">
+  <rect width="48" height="48" rx="10" fill="#0f172a"/>
+  <path d="M14 15h20v5H19v5h13v5H19v5h15v5H14z" fill="#38bdf8"/>
+  <path d="M34 12h2v24h-2z" fill="#f8fafc" opacity=".9"/>
+</svg>

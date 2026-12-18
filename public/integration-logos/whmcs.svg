@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WHMCS">
+  <rect width="64" height="64" rx="14" fill="#0b1f3a"/>
+  <path d="M12 20h7l4 18 5-18h6l5 18 4-18h7l-7 28h-7l-5-17-5 17h-7L12 20Z" fill="#fff"/>
+  <circle cx="50" cy="46" r="6" fill="#38bdf8"/>
+</svg>

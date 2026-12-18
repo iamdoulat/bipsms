@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Perfex CRM">
+  <rect width="64" height="64" rx="14" fill="#0f766e"/>
+  <path d="M18 46V18h17.5c7.2 0 11.5 3.9 11.5 9.9 0 6.2-4.6 10.1-11.9 10.1H26V46h-8Zm8-15.2h9c2.6 0 4.3-1.2 4.3-3.5 0-2.2-1.7-3.5-4.3-3.5h-9v7Z" fill="#fff"/>
+  <circle cx="46" cy="46" r="7" fill="#5eead4"/>
+  <path d="M43 49v-6h3.8c1.5 0 2.3.8 2.3 2s-.9 1.9-2.3 1.9h-1.9V49H43Z" fill="#0f766e"/>
+</svg>

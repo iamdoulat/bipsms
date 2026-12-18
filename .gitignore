@@ -32,6 +32,22 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# local caches & temp
+.turbo
+.cache
+*.log
+tmp/
+temp/
 
 # vercel
 .vercel
